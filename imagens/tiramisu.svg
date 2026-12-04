@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"><rect width="400" height="300" fill="#f7f1e3"/><ellipse cx="200" cy="165" rx="150" ry="105" fill="#e8dcc4"/><ellipse cx="200" cy="160" rx="135" ry="92" fill="#fffdf7"/><ellipse cx="200" cy="160" rx="100" ry="66" fill="none" stroke="#e8dcc4" stroke-width="3"/>
+<g transform="translate(200 165)">
+<polygon points="-80,30 80,30 80,-20 -80,-20" fill="#f3e6c8"/>
+<rect x="-80" y="14" width="160" height="16" fill="#8a5a3b"/>
+<rect x="-80" y="-4" width="160" height="10" fill="#fbf3df"/>
+<rect x="-80" y="-14" width="160" height="10" fill="#8a5a3b"/>
+<polygon points="-80,-20 80,-20 60,-48 -60,-48" fill="#fbf3df"/>
+<polygon points="-80,-20 80,-20 60,-48 -60,-48" fill="#6b4126" opacity=".85"/>
+<g fill="#4a2c1a"><circle cx="-30" cy="-34" r="2"/><circle cx="10" cy="-30" r="2"/><circle cx="40" cy="-38" r="2"/><circle cx="-50" cy="-26" r="2"/></g>
+</g>
+<path d="M250 110 q14 -22 30 -6 q-14 20 -30 6z" fill="#465e42"/><path d="M250 110 l22 -8" stroke="#2c3b2a" stroke-width="1.5"/>
+</svg>

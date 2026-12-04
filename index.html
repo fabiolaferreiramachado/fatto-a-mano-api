@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fatto a Mano – API do Cardápio</title>
+  <style>
+    :root {
+      --verde: #2c3b2a;
+      --beige: #e8dcc4;
+      --marrom: #3a2a20;
+      --terracota: #b23a2e;
+      --creme: #f7f1e3;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: var(--creme);
+      color: var(--marrom);
+      padding: 40px 16px;
+      line-height: 1.5;
+    }
+    main { max-width: 900px; margin: 0 auto; }
+    h1 { color: var(--verde); margin-bottom: 8px; }
+    .sub { margin-bottom: 24px; }
+    .endpoint {
+      background: #fff;
+      border: 1px solid var(--beige);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 32px;
+      font-family: monospace;
+      font-size: 0.95rem;
+      overflow-wrap: anywhere;
+    }
+    .endpoint a { color: var(--terracota); }
+    .grade {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--beige);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .card img { width: 100%; display: block; }
+    .card div { padding: 12px 14px 16px; }
+    .card h3 { font-size: 1rem; color: var(--verde); }
+    .card span { font-size: 0.8rem; color: var(--terracota); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Fatto a Mano – API do Cardápio</h1>
+    <p class="sub">
+      Repositório auxiliar com os dados e as imagens do cardápio, consumidos pelo site Fatto a Mano via <code>fetch()</code>.
+    </p>
+
+    <p class="endpoint">
+      Dados: <a href="cardapio.json">cardapio.json</a>
+    </p>
+
+    <section class="grade" id="grade">Carregando...</section>
+  </main>
+
+  <script>
+    // Prévia dos dados: lê o cardapio.json e mostra cada prato com sua imagem
+    fetch('cardapio.json')
+      .then((res) => res.json())
+      .then((pratos) => {
+        document.getElementById('grade').innerHTML = pratos
+          .map(
+            (p) => `
+            <article class="card">
+              <img src="${p.imagem}" alt="${p.nome}">
+              <div>
+                <span>${p.categoria}</span>
+                <h3>${p.nome}</h3>
+              </div>
+            </article>`
+          )
+          .join('')
+      })
+  </script>
+</body>
+</html>
